@@ -3,6 +3,15 @@
 The main changes of every ValarisAI release. Full release notes, downloads and SHA-256 checksums are on the
 [Releases](https://github.com/ValarisAI/valarisai-releases/releases) page.
 
+## 1.8.0 — 14 December 2026
+- **A simple phone layout** for narrow windows and phones: a model chip in the top bar, a clean start screen with three suggestions, one rounded message box, a side menu (chats, Skills, Tools, Hub, Help, Settings) and a model list that opens from the bottom. Live and full screen stay. The wide layout is unchanged.
+- **The PRO mark is a thin gold outline** everywhere instead of the yellow plate.
+- Includes 1.7.3: Nemotron 3 Ultra (free) is the default model; no postal address in the legal texts.
+
+## 1.7.3 — 14 December 2026
+- **Nemotron 3 Ultra (free) is the default model** (a powerful free model with tools and a 1M-token context; it does not read images). A model you chose yourself stays.
+- Terms of Use, Privacy Policy and the installer's licence text no longer show a street address.
+
 ## 1.7.2 — 12 November 2026
 - **ValarisAI Auto (Pro):** one task, several models by role (think / work / light), fallback model on failures, spending counted per model.
 - **Programs in the background** (up to two, 10 minutes each, always asked, a «Stop» bar above the input).
