@@ -62,5 +62,5 @@ See [SECURITY.md](SECURITY.md).
 
 ---
 
-© 2026 ValarisAI · 6 Marjanishvili street, Tbilisi, Georgia ·
+© 2026 ValarisAI ·
 [Terms](https://valarisai.app/terms.html) · [Privacy](https://valarisai.app/privacy.html)
