@@ -3,6 +3,11 @@
 The main changes of every ValarisAI release. Full release notes, downloads and SHA-256 checksums are on the
 [Releases](https://github.com/ValarisAI/valarisai-releases/releases) page.
 
+## 1.8.1 — 17 December 2026
+- **Automatic switch to a model that can see your files:** attach a picture, a sound or a video to a chat whose model cannot take it, and this chat moves to a free model that can (Nemotron 3.5 Super VL first). The default model for new chats stays Nemotron 3 Ultra. A paid model is never picked for you.
+- **Agent screenshots too:** when the agent's own screenshot reaches a text-only model, the rest of that answer continues on a free model that can see pictures.
+- **«Meet ValarisAI» is back** on the phone start screen (it was hidden by mistake in 1.8.0).
+
 ## 1.8.0 — 14 December 2026
 - **A simple phone layout** for narrow windows and phones: a model chip in the top bar, a clean start screen with three suggestions, one rounded message box, a side menu (chats, Skills, Tools, Hub, Help, Settings) and a model list that opens from the bottom. Live and full screen stay. The wide layout is unchanged.
 - **The PRO mark is a thin gold outline** everywhere instead of the yellow plate.
